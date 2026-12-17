@@ -2,10 +2,7 @@ import cv2
 import matplotlib.pyplot as plt
 
 
-cap = cv2.VideoCapture(r"assets\backflip.mov")
-n_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-
-def show_frame(frame):
+def show_frame(cap, frame):
     cap.set(cv2.CAP_PROP_POS_FRAMES, frame)
     ret, img = cap.read()
 
