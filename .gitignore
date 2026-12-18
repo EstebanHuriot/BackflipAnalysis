@@ -4,4 +4,11 @@ __pycache__/
 .ipynb_checkpoints/
 *.pt
 models/
-data/
+
+
+/data/raw/*
+!/data/raw/backflip.mov
+
+
+/data/keypoints/
+/data/annotated/
