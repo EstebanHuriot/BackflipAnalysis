@@ -13,4 +13,4 @@ models/
 /data/keypoints/
 /data/annotated/
 
-visual_inspection.ipynb
+# visual_inspection.ipynb
